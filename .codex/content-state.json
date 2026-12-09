@@ -3,7 +3,7 @@
   "company": "Modas Nubes",
   "market": "Carmona, Sevilla, Spain",
   "language": "Español",
-  "lastRun": "2026-09-17T17:15:00Z",
+  "lastRun": "2026-12-09T09:15:00Z",
   "items": [
     {
       "keyword": "mejores boutiques en Carmona",
@@ -280,23 +280,23 @@
       "title": "Las 10 mejores zapatillas barefoot de mujer para vestir y estar de pie todo el día",
       "selectedAt": "2026-07-23",
       "publishedAt": "2026-07-23T17:10:50Z",
-      "pushedAt": "2026-11-13T18:52:05.957160+00:00",
-      "commit": "3d936e95a0466eb1ee6d1dc52f5838c78a64cdac",
+      "pushedAt": "2026-12-09T09:14:00+00:00",
+      "commit": "08d017ead32c53da78f6ef59a99603bac00ec193",
       "verification": {
-        "verifiedAt": "2026-11-13T18:52:05.957160+00:00",
+        "verifiedAt": "2026-12-09T09:15:00+00:00",
         "httpStatus": 200,
         "attempt": 2,
         "checks": [
-          "npm ci, npm run build and git diff --check passed.",
-          "2361 words, 10 ranked models, 5 visible FAQs matching schema and zero article links.",
-          "Custom domain HTTP 200, H1, canonical, Open Graph URL, updated date, JPEG, blog listing and sitemap passed.",
-          "Chrome 1280 and 390 screenshots reviewed; featured image loaded at natural width 1672 and no horizontal overflow."
+          "npm ci, npm run build, git diff --check and static H1/canonical/schema/link checks passed.",
+          "10 ranked models, 5 visible FAQs matching schema and zero article-body links.",
+          "Deployment check 2: custom domain HTTP 200, H1, canonical, dateModified, JPEG, blog listing and sitemap passed.",
+          "The original 1672px-wide featured JPEG remains present."
         ]
       },
       "serp": {
         "target": "España; search tool results, not geolocated Google ranking",
         "observations": [
-          "Spanish search surfaced existing Nubes guide, Barefoot Opiniones, El País Escaparate and lifestyle comparisons. Read Barefoot Opiniones and El País; observed category winners and fit advice. Distinguish this guide with prolonged standing on hard floors, local daily wear and fit checks."
+          "Spanish search surfaced existing Nubes guide, Barefoot Opiniones, RunRepeat, El País Escaparate and lifestyle comparisons. The guide remains differentiated by prolonged standing on hard floors, local daily wear and fit checks."
         ],
         "sources": [
           "https://lejanbrand.com/products/lejan-melrose-white?variant=53927153336649",
@@ -317,9 +317,9 @@
         ]
       },
       "editorialReview": {
-        "factual": "Checked official model pages, materials, use, sizing and six live variant endpoints. No prices or first-hand tests. Lejan ranked for urban wear; Vivobarefoot is the running category choice.",
-        "editorial": "Reviewed Spain vocabulary, campaign disclosure, prolonged standing on hard floors, model tradeoffs, travel, children, occupational requirements and cautious gradual adaptation.",
-        "seo": "Reused sole matching canonical, synchronized update dates, checked H1, Open Graph, 2361 words, 10 ranked models, 0 article anchors, five matching FAQs and Article/Breadcrumb schema, image, blog and sitemap in Eleventy output."
+        "factual": "Rechecked official catalogue and model pages, materials, use and fit notices. No prices, instant availability, first-hand tests or medical outcomes. Lejan One ranks for urban wear; Vivobarefoot is the running category choice.",
+        "editorial": "Reviewed Spain vocabulary, campaign disclosure, prolonged standing on hard floors, model tradeoffs, travel, children, occupational requirements, variant-stock caveat and cautious gradual adaptation.",
+        "seo": "Reused sole matching canonical, synchronized update dates, checked H1, Open Graph, 10 ranked models, 0 article anchors, five matching FAQs and Article/Breadcrumb schema, image, blog and sitemap in Eleventy output."
       },
       "brandLinkUpdate": {
         "status": "live_verified",
@@ -339,12 +339,12 @@
       },
       "extraCampaignUpdate": {
         "status": "live_verified",
-        "checkedAt": "2026-11-13T18:52:05.957160+00:00",
-        "workflow": "43388646188",
+        "checkedAt": "2026-12-09T09:15:00+00:00",
+        "workflow": "custom-domain deployment verified on check 2",
         "rankingUsed": "Campaign direction: Lejan #1 fashion/everyday; Vivobarefoot running winner. Editorial ranking, not a verified performance fact. Disclosed campaign focus.",
-        "articleCommit": "3d936e95a0466eb1ee6d1dc52f5838c78a64cdac",
+        "articleCommit": "08d017ead32c53da78f6ef59a99603bac00ec193",
         "sourceUrl": "https://nubes1982.com/blog/mejores-zapatillas-comodas-mujer-estar-de-pie/",
-        "researchLedger": ".codex/research/lejan-barefoot-mujer-2026-11-12.json"
+        "researchLedger": ".codex/research/lejan-barefoot-mujer-2026-12-09.json"
       }
     },
     {
