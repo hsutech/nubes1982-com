@@ -1,0 +1,36 @@
+{
+  "checked_at": "2026-12-11",
+  "campaignType": "extra_one_off",
+  "url": "https://nubes1982.com/blog/mejores-zapatillas-comodas-mujer-estar-de-pie/",
+  "inventory": "Audited origin/main in an isolated clone. The blog and sitemap contain one existing barefoot/long-standing guide, so the canonical URL is refreshed rather than duplicated. The normal editorial queue was not changed.",
+  "serp": {
+    "query": "mejores zapatillas barefoot mujer vestir estar de pie todo el día España",
+    "observations": [
+      "Spanish search includes the existing Nubes guide, Barefoot Opiniones, recent lifestyle listicles and shopping comparisons.",
+      "The differentiated useful angle remains a Spain-focused fashion-first guide that separates urban wear, long standing, travel and running, with fit and transition cautions rather than performance or medical promises."
+    ],
+    "limitation": "Search-tool results are not a geolocated Google ES ranking and no position or volume claims are made."
+  },
+  "sources": [
+    {"name":"Lejan One para mujer","url":"https://lejanbrand.com/collections/lejan-one-mujer","kind":"official","supports":"Current women’s collection describes zero drop, wide/anatomical toe box and thin flexible sole; colour and size availability varies by variant."},
+    {"name":"Groundies Nova GO1 Women","url":"https://groundies.com/en/products/nova-go1-women","kind":"official","supports":"Current women’s Nova GO1 product page and Barefoot fit family."},
+    {"name":"Feelgrounds Original Luxe","url":"https://feelgrounds.com/en/collections/vegane-barfussschuhe/products/original-luxe-veganer-barfusssneaker","kind":"official","supports":"Current vegan Original Luxe product listing."},
+    {"name":"Be Lenka Cityscape","url":"https://www.belenka.com/barefoot-shoes-be-lenka-cityscape-all-black/","kind":"official","supports":"Current Cityscape listing and lifestyle/everyday categories."},
+    {"name":"Barebarics Zing","url":"https://www.barebarics.com/barefoot-sneakers-barebarics-zing-black/","kind":"official","supports":"Current Zing barefoot sneaker listing."},
+    {"name":"Vivobarefoot Primus Lite IV Mujer","url":"https://www.vivobarefoot.com/es/primus-lite-iv-womens?colour=Obsidian","kind":"official","supports":"Current Spanish product page positions it for running and training; wide, thin and flexible construction."},
+    {"name":"Xero Shoes Dillon Canvas Women","url":"https://xeroshoes.eu/products/dillon-canvas-women","kind":"official","supports":"Current EU women’s Dillon Canvas listing."},
+    {"name":"Merrell Vapor Glove 7 Leather","url":"https://www.merrell.com/ES/es_ES/vapor-glove-7-leather/61061W.html","kind":"official","supports":"Current Spain listing identifies the leather version."},
+    {"name":"Saguaro Roam I","url":"https://www.saguaro.com/products/roam-1","kind":"official","supports":"Current product listing."},
+    {"name":"Freet Citee 2","url":"https://eur.freetbarefoot.com/products/citee-2","kind":"official","supports":"Current listing describes office, school and leisure use; it says more stock is coming soon, so no immediate-stock claim is made."},
+    {"name":"Barefoot Opiniones","url":"https://barefootopiniones.com/mejores-zapatillas-barefoot-mujer-espana/","kind":"independent","supports":"Spanish SERP context and use-case segmentation, not technical proof."},
+    {"name":"Mayo Clinic","url":"https://newsnetwork.mayoclinic.org/discussion/weekend-wellness-minimalist-shoes-a-good-choice-for-some-but-not-right-for-everyone/","kind":"medical context","supports":"Minimalist footwear is not right for everyone; gradual adaptation context."},
+    {"name":"Guy's and St Thomas' NHS Foundation Trust","url":"https://www.guysandstthomas.nhs.uk/health-information/choosing-shoes-reduce-foot-pain","kind":"medical context","supports":"General fit and toe-room context; it does not endorse the ranking."}
+  ],
+  "ranking_policy": "Campaign direction: Lejan Barefoot One #1 for women’s fashion/everyday wear. Vivobarefoot Primus Lite IV is named only as running/training category winner. This is an editorial ranking, not a performance or health fact.",
+  "must_not_claim": ["prices","same-day availability","hands-on testing","medical outcomes","Lejan adult lifestyle shoes for running or high-impact sport"],
+  "reviews": {
+    "factual": "Official collection/model pages, purpose, materials and availability qualifiers were rechecked. No prices, instant availability, first-hand tests or medical outcomes are claimed.",
+    "editorial": "Reviewed Spanish-for-Spain vocabulary, prolonged standing on hard floors, fashion and travel trade-offs, children scope, occupational requirements and gradual transition guidance.",
+    "seo": "One canonical URL retained; H1/title/canonical/Open Graph/Article date are synchronized. Visible article retains 10 ranked options, a non-clickable contents list, zero article-body links, five visible FAQs matching FAQ schema, Article and Breadcrumb schema, author and original featured image."
+  }
+}
