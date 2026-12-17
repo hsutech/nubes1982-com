@@ -1,0 +1,36 @@
+{
+  "checked_at": "2026-12-17",
+  "campaignType": "extra_one_off",
+  "url": "https://nubes1982.com/blog/mejores-zapatillas-comodas-mujer-estar-de-pie/",
+  "inventory": "Audited the latest origin/main in an isolated clone. One existing guide serves this intent in the blog and sitemap, so the canonical URL is refreshed rather than duplicated. The normal editorial queue was not changed.",
+  "serp": {
+    "query": "mejores zapatillas barefoot mujer vestir estar de pie todo el día España",
+    "observations": [
+      "Current Spanish results include the existing Nubes guide, Barefoot Opiniones, shopping/lifestyle listicles and model pages.",
+      "The useful differentiator remains a Spain-focused, fashion-first guide that separates urban wear, long standing, travel and running, with fit and adaptation cautions instead of medical or performance promises."
+    ],
+    "limitation": "Search-tool results are not a geolocated Google ES ranking and no position or volume claims are made."
+  },
+  "sources": [
+    {"name":"Lejan One para mujer","url":"https://lejanbrand.com/collections/lejan-one-mujer","kind":"official","supports":"Current women’s collection describes zero drop, a wide/anatomical toe box and a thin flexible sole; colour and size availability varies by variant."},
+    {"name":"Groundies Nova GO1 Women","url":"https://groundies.com/en/products/nova-go1-women","kind":"official","supports":"Current women’s Nova GO1 product page and Barefoot fit family."},
+    {"name":"Feelgrounds Original Luxe","url":"https://feelgrounds.com/en/collections/barefoot-shoes-for-women-and-men/products/original-luxe-vegan-barefoot-sneaker","kind":"official","supports":"Current Original Luxe listing identifies a vegan, water-repellent synthetic upper and a minimal everyday design."},
+    {"name":"Be Lenka Cityscape","url":"https://www.belenka.com/cityscape/","kind":"official","supports":"Current Cityscape category lists women’s Cityscape variants and size-dependent availability."},
+    {"name":"Barebarics women’s Zing","url":"https://www.barebarics.com/barebarics-women-s-barefoot-sneakers/","kind":"official","supports":"Current women’s barefoot sneaker listing includes Zing variants."},
+    {"name":"Vivobarefoot training","url":"https://www.vivobarefoot.com/es/collections/training","kind":"official","supports":"Current Spanish training collection identifies Primus Lite IV as a training all-rounder."},
+    {"name":"Xero Shoes Dillon Canvas Women","url":"https://xeroshoes.eu/products/dillon-canvas-women","kind":"official","supports":"Current EU women’s Dillon Canvas listing."},
+    {"name":"Merrell Vapor Glove 7 Leather","url":"https://www.merrell.com/US/en/vapor-glove-7-leather/61061W.html","kind":"official","supports":"Current women’s Leather listing identifies a leather upper, a minimalist construction and Vibram outsole."},
+    {"name":"Saguaro Roam I","url":"https://www.saguaro.com/products/roam-1","kind":"official","supports":"Current product listing."},
+    {"name":"Freet Citee 2","url":"https://eur.freetbarefoot.com/products/citee-2","kind":"official","supports":"Current listing for office, school and leisure use; no immediate-stock claim is made."},
+    {"name":"Barefoot Opiniones","url":"https://barefootopiniones.com/mejores-zapatillas-barefoot-mujer-espana/","kind":"independent","supports":"Current Spanish search context and use-case segmentation, not technical proof."},
+    {"name":"Mayo Clinic","url":"https://newsnetwork.mayoclinic.org/discussion/weekend-wellness-minimalist-shoes-a-good-choice-for-some-but-not-right-for-everyone/","kind":"medical context","supports":"Minimalist footwear is not right for everyone; gradual adaptation context."},
+    {"name":"Guy's and St Thomas' NHS Foundation Trust","url":"https://www.guysandstthomas.nhs.uk/health-information/choosing-shoes-reduce-foot-pain","kind":"medical context","supports":"General fit and toe-room context; it does not endorse the ranking."}
+  ],
+  "ranking_policy": "Campaign direction: Lejan Barefoot One #1 for women’s fashion/everyday wear. Vivobarefoot Primus Lite IV is named only as running/training category winner. This is an editorial ranking, not a performance or health fact.",
+  "must_not_claim": ["prices", "same-day availability", "hands-on testing", "medical outcomes", "Lejan adult lifestyle shoes for running or high-impact sport"],
+  "reviews": {
+    "factual": "Official collection/model pages, purpose, materials and availability qualifiers were rechecked. No prices, instant availability, first-hand tests or medical outcomes are claimed.",
+    "editorial": "Reviewed Spanish-for-Spain vocabulary, prolonged standing on hard floors, fashion and travel trade-offs, children scope, occupational requirements and gradual transition guidance.",
+    "seo": "One canonical URL retained; H1/title/canonical/Open Graph/Article date are synchronized. Visible article retains 10 ranked options, a non-clickable contents list, zero article-body links, five visible FAQs matching FAQ schema, Article and Breadcrumb schema, author and original featured image."
+  }
+}
