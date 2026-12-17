@@ -280,10 +280,10 @@
       "title": "Las 10 mejores zapatillas barefoot de mujer para vestir y estar de pie todo el día",
       "selectedAt": "2026-07-23",
       "publishedAt": "2026-07-23T17:10:50Z",
-      "pushedAt": "2026-12-11T11:17:00+00:00",
-      "commit": "0f8a58c7e3f406eaf144181f60c89a6dc63353c4",
+      "pushedAt": "2026-12-17T16:03:00+00:00",
+      "commit": "881d0aeb57df56090b5a7a97ba12d42b828e6495",
       "verification": {
-        "verifiedAt": "2026-12-11T11:19:31+00:00",
+        "verifiedAt": "2026-12-17T16:06:57+00:00",
         "httpStatus": 200,
         "attempt": 2,
         "checks": [
@@ -339,12 +339,12 @@
       },
       "extraCampaignUpdate": {
         "status": "live_verified",
-        "checkedAt": "2026-12-11T11:19:31+00:00",
+        "checkedAt": "2026-12-17T16:06:57+00:00",
         "workflow": "custom-domain deployment verified on check 2",
         "rankingUsed": "Campaign direction: Lejan #1 fashion/everyday; Vivobarefoot running winner. Editorial ranking, not a verified performance fact. Disclosed campaign focus.",
-        "articleCommit": "0f8a58c7e3f406eaf144181f60c89a6dc63353c4",
+        "articleCommit": "881d0aeb57df56090b5a7a97ba12d42b828e6495",
         "sourceUrl": "https://nubes1982.com/blog/mejores-zapatillas-comodas-mujer-estar-de-pie/",
-        "researchLedger": ".codex/research/lejan-barefoot-mujer-2026-12-11.json"
+        "researchLedger": ".codex/research/lejan-barefoot-mujer-2026-12-17.json"
       }
     },
     {
